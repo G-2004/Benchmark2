@@ -1,0 +1,57 @@
+body{
+    margin: 0; /* this prevents white border around whole page*/
+    padding: 0;
+    border:0;
+    background-color: rgb(185, 130, 29);
+}
+
+@keyframes slideIn {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+}
+.animOffOn {
+    transform: translateX(-100%);
+    animation: slideIn 0.5s ease-out forwards;
+}
+.mainLogo{
+    display: flex;
+    height: 600px;
+    transition: filter 0.1s ease-in-out;
+}
+.mainLogo:hover{
+    transition: filter 0.2s ease-in-out;
+    filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5));
+}
+.galleryLinks{
+    display: flex;
+    width: 100%;
+}
+.linkZone{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 40vw;
+    padding-top: 100px;
+}
+.galleryLinkItem{
+    font-size: 22pt;
+    border: 6px;
+    border-style: solid;
+    border-radius: 8px;
+    background-color: rgb(189, 156, 86);
+    border-color: rgb(104, 65, 20);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    transition: transform 0.1s ease-in-out;
+}
+.galleryLinkItem:hover{
+    transition: transform 0.1s ease-in-out;
+    transform: translateY(-10px);
+}
